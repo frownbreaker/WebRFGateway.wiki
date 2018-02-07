@@ -13,10 +13,12 @@ The transmitters are 5V operation but the output is 3.3V so can be used directly
 ## IR Transmitter
 IR LEDs are fine but don't drive them directly with a microcontroller like and ESP8266. Use a transistor - you will get a workable range and not damage you microcontrollers! There are large 1W unit too if you need to "blast IR" in most cases a good power supply (use the VIN pin, not the 5V) directly driving the IR LED is essential.
 
-##Range 
+## Range 
 The stock antennas are not great - by design they work but the range is limited. For transmitting over larger areas purchase an antenna or make one from copper wire. I used some telephone wire that a BT engineer had left out near a junction box on the street. I fined one transmitter can cover 2 floors of a large house.
 
 That said radio is unpredictable so if you see something odd don't assume radio reception is working in all places at all time, range and interference vary with location, weather, and other broadcasts including interference from electrical noise from nearby devices.
+
+Read more about range and links for DIY antenna - all mine are homemade and work fine. I've just purchased some commercial RF units but the DIY ones and the cheap transmitters work fine!
 
 ## Background
 Originally I purchased a Wemo switch and like that, I could automate things. While it worked as advertised but I did not like the proprietary nature of the device. Also, the cost £30 per socket in the UK would have meant > £300 for the AV room alone. I wanted to control devices around the house so a total bill of > £500 was not an option.
