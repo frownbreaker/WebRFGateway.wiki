@@ -18,7 +18,7 @@ The stock antennas are not great - by design they work but the range is limited.
 
 That said radio is unpredictable so if you see something odd don't assume radio reception is working in all places at all time, range and interference vary with location, weather, and other broadcasts including interference from electrical noise from nearby devices.
 
-Read more about range and links for DIY antenna - all mine are homemade and work fine. I've just purchased some commercial RF units but the DIY ones and the cheap transmitters work fine!
+[Link to my post about DIY antennas](http://broadbandwheeze.blogspot.com/2017/06/improved-433mhz-transmitter-receiver.html) - all mine are homemade and work fine. I've just purchased some commercial RF units but the DIY ones and the cheap transmitters work fine!
 
 ## Background
 Originally I purchased a Wemo switch and like that, I could automate things. While it worked as advertised but I did not like the proprietary nature of the device. Also, the cost £30 per socket in the UK would have meant > £300 for the AV room alone. I wanted to control devices around the house so a total bill of > £500 was not an option.
@@ -29,4 +29,4 @@ I wanted to automate things – ideally using my existing remote sockets - I pur
 receiver boards 10 cost under $5 USD delivered,  wired a receiver to an Arduino Uno ran some code from the RCSwitch 
 project and got the codes for my sockets.
 
-I did look at projects like http://www.rflink.nl/blog2/wiring but these appeared to require religious levels of zeal for home automation frameworks and the costs of hardware were high. Additionally they took a config not code approach. I knew what I wanted - something small and simple with just a few lines of code. Able to run on an ESP8266 based board requiring only the minimum handful of cheap, basic components.
+I did look at projects like http://www.rflink.nl/blog2/wiring but these appeared to require religious levels of zeal for home automation frameworks and the cost of suggested hardware were high, largely due to the age of these great pieces of engineering, _you know like watching superhouse TV and think I could do that for a lot less money!_ Additionally, they took a config not code approach. I knew what I wanted - something small and simple with just a few lines of code. Able to run on an ESP8266 based board requiring only the minimum handful of cheap, basic components.
