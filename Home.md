@@ -26,3 +26,5 @@ I had an AV room with TV, Amp, Subwoofer, centre speakers, front speaker, rear, 
 I wanted to automate things – ideally using my existing remote sockets - I purchased some cheap 433mHz transmitter / 
 receiver boards 10 cost under $5 USD delivered,  wired a receiver to an Arduino Uno ran some code from the RCSwitch 
 project and got the codes for my sockets.
+
+I did look at projects like http://www.rflink.nl/blog2/wiring but these require religious levels of zeal for home automation frameworks and the costs of hardware were high. I knew what I wanted was something small and simple with just a few lines of code on an ESP8266 based board and a handful of cheap, basic components.
